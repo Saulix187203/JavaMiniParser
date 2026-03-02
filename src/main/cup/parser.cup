@@ -1,0 +1,11 @@
+package com.sv;
+import java_cup.runtime.*;
+
+class Parser;
+
+/*simbolos terminales*/
+terminal MULTIPLY;
+terminal Integer NUMBER;
+
+/*simbolos no terminales*/
+
